@@ -1,0 +1,559 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="block2Text16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\block2Text16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="block2Text32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\block2Text32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="C3D2Revit16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\C3D2Revit16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="C3D2Revit32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\C3D2Revit32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="changeSectionViewHeights16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\changeSectionViewHeights16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="changeSectionViewHeights32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\changeSectionViewHeights32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="channel16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\channel16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="channel32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\channel32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="channel_Modify16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\channel_Modify16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="channel_Modify32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\channel_Modify32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="cleanForBIM16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\cleanForBIM16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="cleanForBIM32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\cleanForBIM32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Construction_BIMsection_16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Construction_BIMsection_16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Construction_BIMsection_32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Construction_BIMsection_32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="CSVsurfacepints16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\CSVsurfacepints16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="CSVsurfacepints32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\CSVsurfacepints32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="generateSampleLinePoint16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\generateSampleLinePoint16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="generateSampleLinePoint32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\generateSampleLinePoint32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="login32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\login16_success.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="login16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\login32_success.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="reverseColor16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\reverseColor16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="reverseColor32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\reverseColor32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="reverseElevation16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\reverseElevation16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="reverseElevation32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\reverseElevation32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="risePointElevation16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\risePointElevation16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="risePointElevation32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\risePointElevation32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="section16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\section16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="section32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\section32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sectionPoints16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sectionPoints16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sectionPoints32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sectionPoints32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shiwAddMaterial16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shiwAddMaterial16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shiwAddMaterial32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shiwAddMaterial32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shiwRotateMP16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shiwRotateMP16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shiwRotateMP32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shiwRotateMP32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="station2xyz16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\station2xyz16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="station2xyz32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\station2xyz32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="surfer16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\surfer16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="surfer32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\surfer32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="TextPointAlign2Line16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\TextPointAlign2Line16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="TextPointAlign2Line32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\TextPointAlign2Line32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="TINpoints16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\TINpoints16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="TINpoints32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\TINpoints32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="upDown16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\upDown16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="upDown32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\upDown32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="step1_circle16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\step1_circle16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="step1_circle32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\step1_circle32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="step1_squre16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\step1_squre16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="step1_squre32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\step1_squre32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="step2_circle16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\step2_circle16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="step2_circle32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\step2_circle32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="step2_transparent_circle16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\step2_transparent_circle16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="step2_transparent_circle32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\step2_transparent_circle32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="step3_circle16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\step3_circle32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="step3_circle32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\step3_circle16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="step3_transparent_circle16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\step3_transparent_circle16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="step3_transparent_circle32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\step3_transparent_circle32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="step4_circle16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\step4_circle16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="step4_circle32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\step4_circle32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="step4_transparent_circle16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\step4_transparent_circle16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="step4_transparent_circle32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\step4_transparent_circle32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="step5_circle16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\step5_circle16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="step5_circle32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\step5_circle32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="SectionViewpic16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\SectionViewpic16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="SectionViewpic32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\SectionViewpic32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="settlement16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\settlement16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="settlement32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\settlement32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Qep沉降线命名标准" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Qep沉降线命名标准.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="excel16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\excel16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="excel32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\excel32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="批装图框示意图" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\批装图框示意图.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="average16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\average16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="average32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\average32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="installFrame16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\installFrame16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="installFrame32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\installFrame32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shiwframe16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shiwframe16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shiwframe32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shiwframe32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tinInfo32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tinInfo32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tinInfo16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tinInfo16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sectionJPG16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sectionJPG16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sectionJPG32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sectionJPG32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="坡度" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\坡度.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="cfd16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\cfd16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="cfd32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\cfd32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="verified_not_ok16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\verified_not_ok16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="verified_not_ok32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\verified_not_ok32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="verified_ok16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\verified_ok16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="verified_ok32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\verified_ok32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hatch16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hatch16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hatch32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hatch32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="offsetProfile16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\offsetProfile16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="offsetProfile32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\offsetProfile32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="QepFiles" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\QepFiles.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="EBIM16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\EBIM16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="EBIM32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\EBIM32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="reservoir16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\reservoir16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="reservoir32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\reservoir32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="多段线格式" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\多段线格式.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="drege16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\drege16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="drege32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\drege32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="bread16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\bread16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="bread32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\bread32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ALIGNMENT_CREATE16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\ALIGNMENT_CREATE16.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ALIGNMENT_CREATE_FROM_POLYLINE16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\ALIGNMENT_CREATE_FROM_POLYLINE16.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ALIGNMENT_OFFSET_CREATE16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\ALIGNMENT_OFFSET_CREATE16.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="C3D16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\C3D16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="C3D32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\C3D32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="earthGrid16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\earthGrid16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="earthGrid32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\earthGrid32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="envelope16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\envelope16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="envelope32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\envelope32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="FEATURE_LINE_CREATE16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\FEATURE_LINE_CREATE16.BMP;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="FEATURE_LINE_CREATE32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\FEATURE_LINE_CREATE32.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="FEATURE_LINE_CREATE_FROM_OBJECTS" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\FEATURE_LINE_CREATE_FROM_OBJECTS.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="parallel16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\parallel16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="parallel32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\parallel32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="PROFILE_CREATE_FROM_SURFACE16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\PROFILE_CREATE_FROM_SURFACE16.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="PROFILE_VIEW16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\PROFILE_VIEW16.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="PROFILE_VIEW_CREATE16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\PROFILE_VIEW_CREATE16.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sourceC3D16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sourceC3D16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sourceC3D32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sourceC3D32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="SURFACE_CREATE16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\SURFACE_CREATE16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="SURFACE_CREATE32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\SURFACE_CREATE32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="thalweg16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\thalweg16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="thalweg32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\thalweg32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tutorial16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tutorial16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tutorial32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tutorial32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="usercontour16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\usercontour16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="usercontour32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\usercontour32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="VOLUMES_DASHBOARD16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\VOLUMES_DASHBOARD16.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="alignment16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\alignment16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="alignment32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\alignment32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="assembly16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\assembly16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="assembly32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\assembly32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="cad16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\cad16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="cad32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\cad32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="export16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\export16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="export32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\export32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="用户等高线" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\用户等高线.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dxf16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dxf16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dxf32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dxf32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="spline16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\采样线16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="spline32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\采样线32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="thining16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\thining16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="thining32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\thining32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="BIM16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\BIM16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="BIM32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\BIM32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+</root>

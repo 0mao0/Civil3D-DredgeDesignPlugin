@@ -1,0 +1,40 @@
+## Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Build results
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+bld/
+[Bb]in/
+[Oo]bj/
+
+## NuGet
+packages/
+*.nupkg
+**/[Pp]ackages/**
+
+## Third-party DLLs (proprietary, not for redistribution)
+3rdParty/Autodesk/
+3rdParty/shiwBIM/
+
+## Visual Studio cache/options
+.vs/
+
+## Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+## Misc
+*.pdb
+*.cache
+*.log
+解释.pptx

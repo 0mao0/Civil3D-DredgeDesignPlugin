@@ -1,0 +1,961 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8E144EB4-2796-4FAD-B26B-B0EE799878B7}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>shiw_C3D</RootNamespace>
+    <AssemblyName>shiwBIM-c3d</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>C:\Users\X1\AppData\Roaming\Autodesk\ApplicationPlugins\shiwBIM-c3d.bundle\Contents\R20\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x64</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="accoremgd">
+      <HintPath>3rdParty\Autodesk\AutoCAD\2016\accoremgd.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="AcCui">
+      <HintPath>3rdParty\Autodesk\AutoCAD\2016\AcCui.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="acdbmgd">
+      <HintPath>3rdParty\Autodesk\AutoCAD\2016\acdbmgd.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="acmgd">
+      <HintPath>3rdParty\Autodesk\AutoCAD\2016\acmgd.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="AcWindows">
+      <HintPath>3rdParty\Autodesk\AutoCAD\2016\AcWindows.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="AdWindows">
+      <HintPath>3rdParty\Autodesk\AutoCAD\2016\AdWindows.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="AecBaseMgd">
+      <HintPath>3rdParty\Autodesk\AutoCAD\2016\AecBaseMgd.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="AeccDbMgd">
+      <HintPath>3rdParty\Autodesk\AutoCAD\2016\AeccDbMgd.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="GeoAPI, Version=1.7.5.0, Culture=neutral, PublicKeyToken=a1a0da7def465678, processorArchitecture=MSIL">
+      <HintPath>packages\GeoAPI.Core.1.7.5\lib\net45\GeoAPI.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GeoAPI.CoordinateSystems, Version=1.7.5.0, Culture=neutral, PublicKeyToken=a1a0da7def465678, processorArchitecture=MSIL">
+      <HintPath>packages\GeoAPI.CoordinateSystems.1.7.5\lib\net45\GeoAPI.CoordinateSystems.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Ionic.Zip, Version=1.9.1.8, Culture=neutral, PublicKeyToken=edbe51ad942a3f5c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>3rdParty\zip\Ionic.Zip.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>3rdParty\NPOI\Microsoft.Office.Interop.Excel.dll</HintPath>
+    </Reference>
+    <Reference Include="netDxf, Version=2.0.3.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>3rdParty\netDxf\netDxf.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=12.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>packages\Newtonsoft.Json.12.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="NPOI, Version=2.3.0.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>3rdParty\NPOI\NPOI.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OOXML, Version=2.3.0.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>3rdParty\NPOI\NPOI.OOXML.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OpenXml4Net, Version=2.3.0.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>3rdParty\NPOI\NPOI.OpenXml4Net.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OpenXmlFormats, Version=2.3.0.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>3rdParty\NPOI\NPOI.OpenXmlFormats.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="ProjNET, Version=1.4.0.0, Culture=neutral, PublicKeyToken=a1f5bdcd9c6f5740, processorArchitecture=MSIL">
+      <HintPath>packages\ProjNET4GeoAPI.1.4.1\lib\net45\ProjNET.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Shiw.Widget, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>3rdParty\shiwBIM\Shiw.Widget.dll</HintPath>
+    </Reference>
+    <Reference Include="SHIWAuthorization">
+      <HintPath>..\授权模块集成Demo\DLL\SHIWAuthorization.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="commands.cs" />
+    <Compile Include="Handler\adskCommandHandler.cs" />
+    <Compile Include="Handler\commandHandler.cs" />
+    <Compile Include="Handler\cadHandler.cs" />
+    <Compile Include="Handler\IOHandler.cs" />
+    <Compile Include="Handler\geomHandler.cs" />
+    <Compile Include="Handler\modelHandler.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="Settings.cs" />
+    <Compile Include="shiwRibbon.cs" />
+    <Compile Include="WPF\shiw_export_CADelements.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_export_CADelements.Designer.cs">
+      <DependentUpon>shiw_export_CADelements.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_thinSurface.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_thinSurface.Designer.cs">
+      <DependentUpon>shiw_gen_thinSurface.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_3Ddrege.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_3Ddrege.Designer.cs">
+      <DependentUpon>shiw_gen_3Ddrege.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_exchangeCoord.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_exchangeCoord.Designer.cs">
+      <DependentUpon>shiw_exchangeCoord.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_thalweg1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_thalweg1.Designer.cs">
+      <DependentUpon>shiw_gen_thalweg1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_spLines.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_spLines.Designer.cs">
+      <DependentUpon>shiw_gen_spLines.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_export_CFDLagrange.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_export_CFDLagrange.Designer.cs">
+      <DependentUpon>shiw_export_CFDLagrange.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_export_envelopeSurfacePts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_export_envelopeSurfacePts.Designer.cs">
+      <DependentUpon>shiw_export_envelopeSurfacePts.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_elevationBanding.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_elevationBanding.Designer.cs">
+      <DependentUpon>shiw_gen_elevationBanding.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_export_reservoir_Volume.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_export_reservoir_Volume.Designer.cs">
+      <DependentUpon>shiw_export_reservoir_Volume.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_draw_hatch_CutArea.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_draw_hatch_CutArea.Designer.cs">
+      <DependentUpon>shiw_draw_hatch_CutArea.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_export_TIN_Info.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_export_TIN_Info.Designer.cs">
+      <DependentUpon>shiw_export_TIN_Info.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_export_AverageSurface.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_export_AverageSurface.Designer.cs">
+      <DependentUpon>shiw_export_AverageSurface.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_export_matlist.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_export_matlist.Designer.cs">
+      <DependentUpon>shiw_export_matlist.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_export_SectionView_JPG.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_export_SectionView_JPG.Designer.cs">
+      <DependentUpon>shiw_export_SectionView_JPG.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_userContour.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_userContour.Designer.cs">
+      <DependentUpon>shiw_gen_userContour.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_goto_DregeAssembly.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_goto_DregeAssembly.Designer.cs">
+      <DependentUpon>shiw_goto_DregeAssembly.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_shiwframe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_shiwframe.Designer.cs">
+      <DependentUpon>shiw_gen_shiwframe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_draw_PolyLines.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_draw_PolyLines.Designer.cs">
+      <DependentUpon>shiw_draw_PolyLines.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_read_Volume_XLS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_read_Volume_XLS.Designer.cs">
+      <DependentUpon>shiw_read_Volume_XLS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_install_frame.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_install_frame.Designer.cs">
+      <DependentUpon>shiw_gen_install_frame.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_settlementSurface.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_settlementSurface.Designer.cs">
+      <DependentUpon>shiw_gen_settlementSurface.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_rotate_riverMP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_rotate_riverMP.Designer.cs">
+      <DependentUpon>shiw_gen_rotate_riverMP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_export_CPlan_excel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_export_CPlan_excel.Designer.cs">
+      <DependentUpon>shiw_export_CPlan_excel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_export_CPlan_BIMsection.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_export_CPlan_BIMsection.Designer.cs">
+      <DependentUpon>shiw_export_CPlan_BIMsection.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_export_Alignment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_export_Alignment.Designer.cs">
+      <DependentUpon>shiw_export_Alignment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_export_BIMsection.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_export_BIMsection.Designer.cs">
+      <DependentUpon>shiw_export_BIMsection.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_add_CPlan_matList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_add_CPlan_matList.Designer.cs">
+      <DependentUpon>shiw_gen_add_CPlan_matList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_read_CPlan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_read_CPlan.Designer.cs">
+      <DependentUpon>shiw_read_CPlan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_add_matList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WPF\shiw_gen_add_matList.Designer.cs">
+      <DependentUpon>shiw_gen_add_matList.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_export_CADelements.resx">
+      <DependentUpon>shiw_export_CADelements.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_gen_thinSurface.resx">
+      <DependentUpon>shiw_gen_thinSurface.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_gen_3Ddrege.resx">
+      <DependentUpon>shiw_gen_3Ddrege.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_exchangeCoord.resx">
+      <DependentUpon>shiw_exchangeCoord.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_gen_thalweg1.resx">
+      <DependentUpon>shiw_gen_thalweg1.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_gen_spLines.resx">
+      <DependentUpon>shiw_gen_spLines.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_export_CFDLagrange.resx">
+      <DependentUpon>shiw_export_CFDLagrange.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_export_envelopeSurfacePts.resx">
+      <DependentUpon>shiw_export_envelopeSurfacePts.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_gen_elevationBanding.resx">
+      <DependentUpon>shiw_gen_elevationBanding.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_export_reservoir_Volume.resx">
+      <DependentUpon>shiw_export_reservoir_Volume.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_draw_hatch_CutArea.resx">
+      <DependentUpon>shiw_draw_hatch_CutArea.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_export_TIN_Info.resx">
+      <DependentUpon>shiw_export_TIN_Info.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_export_AverageSurface.resx">
+      <DependentUpon>shiw_export_AverageSurface.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_export_matlist.resx">
+      <DependentUpon>shiw_export_matlist.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_export_SectionView_JPG.resx">
+      <DependentUpon>shiw_export_SectionView_JPG.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_gen_userContour.resx">
+      <DependentUpon>shiw_gen_userContour.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_goto_DregeAssembly.resx">
+      <DependentUpon>shiw_goto_DregeAssembly.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_gen_shiwframe.resx">
+      <DependentUpon>shiw_gen_shiwframe.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_draw_PolyLines.resx">
+      <DependentUpon>shiw_draw_PolyLines.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_read_Volume_XLS.resx">
+      <DependentUpon>shiw_read_Volume_XLS.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_gen_install_frame.resx">
+      <DependentUpon>shiw_gen_install_frame.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_gen_settlementSurface.resx">
+      <DependentUpon>shiw_gen_settlementSurface.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_gen_rotate_riverMP.resx">
+      <DependentUpon>shiw_gen_rotate_riverMP.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_export_CPlan_excel.resx">
+      <DependentUpon>shiw_export_CPlan_excel.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_export_CPlan_BIMsection.resx">
+      <DependentUpon>shiw_export_CPlan_BIMsection.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_export_Alignment.resx">
+      <DependentUpon>shiw_export_Alignment.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_export_BIMsection.resx">
+      <DependentUpon>shiw_export_BIMsection.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_gen_add_CPlan_matList.resx">
+      <DependentUpon>shiw_gen_add_CPlan_matList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_read_CPlan.resx">
+      <DependentUpon>shiw_read_CPlan.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WPF\shiw_gen_add_matList.resx">
+      <DependentUpon>shiw_gen_add_matList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Resources\Construction_BIMsection_16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Construction_BIMsection_32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TINpoints16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TINpoints32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\CSVsurfacepints16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\CSVsurfacepints32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sectionPoints16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sectionPoints32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\upDown32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\upDown16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\channel_Modify16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\channel_Modify32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login16_success.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login32_success.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\section16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\section32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\channel16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\channel32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shiwRotateMP16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shiwRotateMP32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TextPointAlign2Line16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TextPointAlign2Line32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\block2Text16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\block2Text32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\surfer16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\surfer32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\C3D2Revit32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\C3D2Revit16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cleanForBIM16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cleanForBIM32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\station2xyz32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\station2xyz16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\generateSampleLinePoint16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\generateSampleLinePoint32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\changeSectionViewHeights16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\changeSectionViewHeights32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reverseElevation32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reverseElevation16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reverseColor16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reverseColor32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\risePointElevation32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\risePointElevation16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\step1_circle16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\step1_circle32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\step1_squre16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\step1_squre32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\step2_circle16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\step2_circle32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\step3_circle16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\step3_circle32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\step4_circle16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\step4_circle32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\step5_circle16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\step5_circle32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\step2_transparent_circle16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\step2_transparent_circle32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\step3_transparent_circle16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\step3_transparent_circle32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\step4_transparent_circle16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\step4_transparent_circle32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SectionViewpic16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SectionViewpic32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\settlement16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\settlement32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Qep沉降线命名标准.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\excel32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\excel16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\批装图框示意图.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\installFrame16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\installFrame32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shiwframe16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shiwframe32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\intInfo16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tinInfo32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tinInfo16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sectionJPG16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sectionJPG32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\坡度.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cfd16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cfd32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\verified_not_ok16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\verified_not_ok32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\verified_ok16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\verified_ok32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hatch16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hatch32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\offsetProfile16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\offsetProfile32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\QepFiles.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\average16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\average32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reservoir16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reservoir32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\多段线格式.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EBIM16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EBIM32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\drege16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\drege32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\breads16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\breads32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bread48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bread64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bread16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bread32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\earthGrid16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\earthGrid32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\FEATURE_LINE_CREATE32.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SURFACE_CREATE16.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SURFACE_CREATE32.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\usercontour16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\usercontour32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\envelope16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\envelope32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\parallel16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\parallel32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\thalweg16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\thalweg32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ALIGNMENT_CREATE_FROM_POLYLINE16.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ALIGNMENT_CREATE16.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ALIGNMENT_OFFSET_CREATE16.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\FEATURE_LINE_CREATE_FROM_OBJECTS.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\FEATURE_LINE_CREATE16.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PROFILE_CREATE_FROM_SURFACE16.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PROFILE_VIEW_CREATE16.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PROFILE_VIEW16.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\C3D16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\C3D32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sourceC3D16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sourceC3D32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SURFACE_CREATE16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SURFACE_CREATE32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\VOLUMES_DASHBOARD16.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cad16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cad32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shiwAddMaterial16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shiwAddMaterial32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\alignment16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\alignment32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\assembly16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\assembly32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\用户等高线.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tutorial16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tutorial32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\export16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\export32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\spline16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\spline32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dxf16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dxf32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\采样线16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\采样线32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\thining16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\thining32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BIM32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BIM16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="x64\SQLite.Interop.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="x86\SQLite.Interop.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

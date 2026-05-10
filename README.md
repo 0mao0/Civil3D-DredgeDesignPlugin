@@ -1,4 +1,4 @@
-# Civil3D-DredgeDesignPlugin
+# DredgeDesign_Civil3DPlugin
 
 <p align="center">
   <strong>基于 Autodesk AutoCAD Civil3D 的疏浚工程设计插件</strong>
